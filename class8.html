@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!-- This tells the browser that this document uses modern HTML5. -->
+<html lang="en">
+	<head>
+		<!-- UTF-8 lets the page display letters and symbols correctly. -->
+		<meta charset="UTF-8" />
+
+		<!-- This helps the page fit nicely on phones, tablets, and computers. -->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<!-- The title appears on the browser tab. -->
+		<title>Grade 8 HTML Lesson</title>
+
+		<style>
+			/* Keep gallery images in one row and allow the row to scroll sideways. */
+			.image-gallery {
+				display: flex;
+				gap: 16px;
+				overflow-x: auto;
+				padding: 12px 4px 18px;
+				max-width: 100%;
+			}
+
+			/* Each image keeps the same size while the gallery is being scrolled. */
+			.image-gallery img {
+				flex: 0 0 auto;
+				width: 300px;
+				height: 220px;
+				object-fit: cover;
+				border: 2px solid #2f6690;
+				border-radius: 8px;
+			}
+		</style>
+	</head>
+
+	<body>
+		<!-- Everything inside body is shown on the web page. -->
+
+		<!-- h1 is the biggest and most important heading on this page. -->
+		<h1>Welcome to HTML</h1>
+
+		<!-- p means paragraph. It is used for normal sentences. -->
+		<p>HTML helps us create the structure of a web page.</p>
+
+		<!-- h2 is a smaller heading used for a new section. -->
+		<h2>What does HTML mean?</h2>
+		<p>
+			HTML stands for <strong>HyperText Markup Language</strong>. It uses
+			elements, also called tags, to tell the browser what each part of a page
+			means.
+		</p>
+
+		<!-- The align attribute can position text on the left, center, or right. -->
+		<h2>Text alignment</h2>
+		<p align="center">This paragraph is aligned in the center.</p>
+		<p align="left">This paragraph is aligned on the right.</p>
+
+		<!--
+			The marquee element makes text move across the page.
+			It is an old HTML element and is not recommended for modern websites.
+		-->
+		<h2>Moving text</h2>
+		<marquee>Welcome to our Grade 8 HTML lesson!</marquee>
+
+		<!--
+			The font element changes text appearance, such as its color and size.
+			It is also an old element; modern websites use CSS for font styles.
+		-->
+		<marquee><h2>Font style</h2></marquee>
+		<p>
+			<font face="Georgia" size="5" color="blue">
+				This text uses a different font, size, and color.
+			</font>
+		</p>
+
+		<!-- ul creates an unordered list, and each li creates one list item. -->
+		<h2>Things HTML can add</h2>
+		<ul>
+			<li>Headings and paragraphs</li>
+			<li>Images and links</li>
+			<li>Lists and tables</li>
+		</ul>
+
+		<!-- The a element creates a link. href contains the page address. -->
+		<p>
+			Visit
+			<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN Web Docs</a>
+			to learn more about HTML.
+		</p>
+
+		<!--
+			The img element displays a picture.
+			It is an empty element, so it does not need a closing </img> tag.
+			The alt text describes the image for people who cannot see it.
+		-->
+		<h2>A simple picture</h2>
+		<img
+			src="https://placehold.co/300x150/2f6690/ffffff?text=HTML+is+fun"
+			alt="A blue picture saying HTML is fun"
+			width="300"
+			height="150"
+		/>
+
+		<!--
+			This is a small table. The first row contains headings (th).
+			The other rows contain ordinary table data (td).
+		-->
+		<h2>Common HTML tags</h2>
+		<table>
+			<tr>
+				<th>Tag</th>
+				<th>Purpose</th>
+			</tr>
+			<tr>
+				<td>&lt;h1&gt;</td>
+				<td>Creates the main heading</td>
+			</tr>
+			<tr>
+				<td>&lt;p&gt;</td>
+				<td>Creates a paragraph</td>
+			</tr>
+			<tr>
+				<td>&lt;a&gt;</td>
+				<td>Creates a link</td>
+			</tr>
+		</table>
+
+		<!--
+			This collection is below the table.
+			Use the horizontal scrollbar at the bottom to see images on the right.
+		-->
+		<h2>Learning by Doing</h2>
+		<div class="image-gallery">
+			<!-- Your existing image is the first image in the collection. -->
+			<img
+				src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.01.58 (1).jpeg"
+				alt="Students learning by doing"
+			/>
+			<img
+				src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.02.02.jpeg"
+				alt="Students doing and learning"
+
+			/>
+			<img
+				src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.03.31.jpeg"
+				alt="Students doing an experiment"
+			/>
+			<img
+				src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.03.29 (2).jpeg"
+				alt="Students learning through teamwork"
+			/>
+            <img src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.03.35 (1).jpeg"
+            alt="celebrating bdy"
+            height="450"
+            width="300"
+            />
+            <img src="C:\Users\Naveen\OneDrive\Pictures\memo\WhatsApp Image 2026-09-03 at 08.03.35.jpeg"
+            alt="bdy celebration"
+            />
+		</div>
+        <h2>Moving text</h2>
+            <marquee>Learning by doing is the best way to understand HTML!</marquee>
+        
+
+		<!-- footer usually contains information about the page or its author. -->
+		<footer>
+			<p>Made for Grade 8 HTML practice.</p>
+		</footer>
+	</body>
+</html>
